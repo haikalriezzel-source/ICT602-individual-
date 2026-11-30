@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!-- Main container for the bill details screen. -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F7F5"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Page heading. -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Bill Details"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:textColor="#176B45"
+            android:gravity="center"
+            android:layout_marginBottom="25dp"/>
+
+        <!-- Month selection. -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Month"
+            android:textStyle="bold"
+            android:textColor="#333333"
+            android:textSize="16sp"/>
+
+        <Spinner
+            android:id="@+id/spinnerDetailMonth"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="5dp"/>
+
+        <!-- Electricity usage. -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Electricity Usage (kWh)"
+            android:textStyle="bold"
+            android:textColor="#333333"
+            android:textSize="16sp"
+            android:layout_marginTop="18dp"/>
+
+        <EditText
+            android:id="@+id/editDetailUnits"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Enter units (1 - 1000)"
+            android:inputType="number"
+            android:maxLength="4"
+            android:padding="12dp"/>
+
+        <!-- Rebate selection. -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Rebate Percentage"
+            android:textStyle="bold"
+            android:textColor="#333333"
+            android:textSize="16sp"
+            android:layout_marginTop="18dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroupDetailRebate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <RadioButton
+                android:id="@+id/detailRebate0"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0%"/>
+
+            <RadioButton
+                android:id="@+id/detailRebate1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="1%"/>
+
+            <RadioButton
+                android:id="@+id/detailRebate2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="2%"/>
+
+            <RadioButton
+                android:id="@+id/detailRebate3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="3%"/>
+
+            <RadioButton
+                android:id="@+id/detailRebate4"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="4%"/>
+
+            <RadioButton
+                android:id="@+id/detailRebate5"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="5%"/>
+
+        </RadioGroup>
+
+        <!-- Total charges display. -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Total Charges"
+            android:textStyle="bold"
+            android:textColor="#777777"
+            android:textSize="14sp"
+            android:layout_marginTop="20dp"/>
+
+        <TextView
+            android:id="@+id/txtDetailTotal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="RM 0.00"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#333333"/>
+
+        <!-- Final cost display. -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Final Cost After Rebate"
+            android:textStyle="bold"
+            android:textColor="#777777"
+            android:textSize="14sp"
+            android:layout_marginTop="15dp"/>
+
+        <TextView
+            android:id="@+id/txtDetailFinal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="RM 0.00"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#176B45"/>
+
+        <!-- Save changes button. -->
+        <Button
+            android:id="@+id/btnSaveChanges"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Save Changes"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#176B45"
+            android:layout_marginTop="25dp"/>
+
+        <!-- Delete record button. -->
+        <Button
+            android:id="@+id/btnDelete"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Delete Bill"
+            android:backgroundTint="#C62828"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="10dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

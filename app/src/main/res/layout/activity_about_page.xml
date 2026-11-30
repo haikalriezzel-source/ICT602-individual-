@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!-- Scrollable About page layout. -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F7F5"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Page heading. -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="About Application"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:textColor="#176B45"
+            android:gravity="center"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Student photograph. -->
+        <ImageView
+            android:id="@+id/imgStudent"
+            android:layout_width="130dp"
+            android:layout_height="130dp"
+            android:layout_gravity="center"
+            android:src="@drawable/haikal"
+            android:scaleType="centerCrop"
+            android:contentDescription="Student photograph"
+            android:background="#DDDDDD"
+            android:padding="15dp"/>
+
+        <!-- Student information. -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Student Information"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:textColor="#176B45"
+            android:layout_marginTop="20dp"/>
+
+        <TextView
+            android:id="@+id/txtStudentName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Full Name: Muhammad Haikal bin Riezzel"
+            android:textSize="15sp"
+            android:textColor="#333333"
+            android:layout_marginTop="10dp"/>
+
+        <TextView
+            android:id="@+id/txtStudentId"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Student ID: 2025422746"
+            android:textSize="15sp"
+            android:textColor="#333333"
+            android:layout_marginTop="8dp"/>
+
+        <TextView
+            android:id="@+id/txtCourse"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Course: CS240 (Information Technology"
+            android:textSize="15sp"
+            android:textColor="#333333"
+            android:layout_marginTop="8dp"/>
+
+        <!-- Application description. -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="About Electricity Bill Estimator"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:textColor="#176B45"
+            android:layout_marginTop="25dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Electricity Bill Estimator is an Android application designed to help users estimate their monthly electricity expenses based on electricity consumption and rebate percentage. The application calculates progressive electricity charges and stores bill records locally."
+            android:textSize="14sp"
+            android:textColor="#555555"
+            android:lineSpacingExtra="5dp"
+            android:layout_marginTop="10dp"/>
+
+        <!-- Application usage instructions. -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="How to Use the Application"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:textColor="#176B45"
+            android:layout_marginTop="25dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1. Open the application to access the main calculator page.\n\n2. Select the month for your electricity bill.\n\n3. Enter your electricity consumption between 1 and 1000 kWh.\n\n4. Select your rebate percentage between 0% and 5%.\n\n5. Press Calculate Bill to calculate your total charges and final cost.\n\n6. Your calculated bill will automatically be saved in the local database.\n\n7. Select Bill History to view your previously saved bills.\n\n8. Tap a bill record to view its details, edit the information or delete the record."
+            android:textSize="14sp"
+            android:textColor="#555555"
+            android:lineSpacingExtra="5dp"
+            android:layout_marginTop="10dp"/>
+
+        <!-- GitHub application website. -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Application Website"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:textColor="#176B45"
+            android:layout_marginTop="25dp"/>
+
+        <TextView
+            android:id="@+id/txtGithub"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Visit our GitHub Repository"
+            android:textSize="15sp"
+            android:textColor="#1565C0"
+            android:autoLink="web"
+            android:layout_marginTop="10dp"/>
+
+        <!-- Copyright statement. -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="© 2026 Electricity Bill Estimator. All Rights Reserved."
+            android:textSize="12sp"
+            android:textColor="#888888"
+            android:gravity="center"
+            android:layout_marginTop="30dp"
+            android:layout_marginBottom="20dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

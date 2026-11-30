@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F7F5"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Application Heading -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Electricity Bill Estimator"
+            android:textColor="#176B45"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginTop="15dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Calculate your monthly electricity expenses"
+            android:textColor="#777777"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="25dp"/>
+
+        <!-- Month Selection -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Select Month"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="#333333"/>
+
+        <Spinner
+            android:id="@+id/spinnerMonth"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#176B45"/>
+
+        <!-- Electricity Usage -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Electricity Usage (kWh)"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="#333333"
+            android:layout_marginTop="20dp"/>
+
+        <EditText
+            android:id="@+id/editUnits"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Enter electricity units (1 - 1000)"
+            android:inputType="number"
+            android:maxLength="4"
+            android:padding="12dp"
+            android:backgroundTint="#176B45"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Enter your monthly electricity consumption between 1 and 1000 kWh."
+            android:textColor="#777777"
+            android:textSize="12sp"
+            android:layout_marginTop="5dp"/>
+
+        <!-- Rebate Selection -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Rebate Percentage"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="#333333"
+            android:layout_marginTop="20dp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroupRebate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp">
+
+            <RadioButton
+                android:id="@+id/rebate0"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0%"
+                android:checked="true"/>
+
+            <RadioButton
+                android:id="@+id/rebate1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="1%"/>
+
+            <RadioButton
+                android:id="@+id/rebate2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="2%"/>
+
+            <RadioButton
+                android:id="@+id/rebate3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="3%"/>
+
+            <RadioButton
+                android:id="@+id/rebate4"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="4%"/>
+
+            <RadioButton
+                android:id="@+id/rebate5"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="5%"/>
+
+        </RadioGroup>
+
+
+        <!-- Helpful notice for rebate selection -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Select a rebate percentage between 0% and 5%."
+            android:textColor="#777777"
+            android:textSize="12sp"
+            android:layout_marginTop="5dp"/>
+
+
+        <!-- Calculate Button -->
+        <Button
+            android:id="@+id/btnCalculate"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Calculate Bill"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:backgroundTint="#176B45"
+            android:layout_marginTop="25dp"/>
+
+        <!-- Calculation Results -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:background="#FFFFFF"
+            android:layout_marginTop="25dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Calculation Results"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#176B45"
+                android:layout_marginBottom="15dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Total Charges"
+                android:textColor="#777777"
+                android:textSize="14sp"/>
+
+            <TextView
+                android:id="@+id/txtTotalCharges"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="RM 0.00"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#333333"
+                android:layout_marginBottom="15dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Final Cost After Rebate"
+                android:textColor="#777777"
+                android:textSize="14sp"/>
+
+            <TextView
+                android:id="@+id/txtFinalCost"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="RM 0.00"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:textColor="#176B45"/>
+
+        </LinearLayout>
+
+        <!-- Navigation Buttons -->
+        <Button
+            android:id="@+id/btnHistory"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="Bill History"
+            android:layout_marginTop="20dp"/>
+
+        <Button
+            android:id="@+id/btnAbout"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="About Application"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="20dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

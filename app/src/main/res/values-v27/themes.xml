@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.HaikalIndividual" parent="Theme.AppCompat.Light.DarkActionBar">
+
+        <!-- Primary application colour. -->
+        <item name="colorPrimary">#176B45</item>
+
+        <!-- Darker primary colour. -->
+        <item name="colorPrimaryDark">#104D32</item>
+
+        <!-- Accent colour. -->
+        <item name="colorAccent">#2EAD70</item>
+
+        <!-- Use light status bar icons. -->
+        <item name="android:statusBarColor">#104D32</item>
+
+        <!-- Use a light navigation bar. -->
+        <item name="android:navigationBarColor">#F4F7F5</item>
+
+        <!-- Dark navigation bar icons. -->
+        <item name="android:windowLightNavigationBar">true</item>
+
+        <!-- Light application background. -->
+        <item name="android:windowBackground">#F4F7F5</item>
+
+    </style>
+</resources>
